@@ -77,8 +77,8 @@ body::before {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(ellipse 60% 50% at 25% 25%, rgba(109, 60, 200, 0.32), transparent 60%),
-    radial-gradient(ellipse 45% 40% at 75% 10%, rgba(59, 30, 110, 0.26), transparent 65%);
+    radial-gradient(ellipse 60% 50% at 25% 25%, rgba(60, 107, 200, 0.32), transparent 60%),
+    radial-gradient(ellipse 45% 40% at 75% 10%, rgba(16, 45, 101, 0.32), transparent 65%);
   pointer-events: none;
 }
 
